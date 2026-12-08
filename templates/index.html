@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="THE LAST SOUL — Reach, Connect, Disciple. A worldwide online soul-winning platform.">
+  <title>THE LAST SOUL | Reach • Connect • Disciple</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#home">
+      <div class="brand-mark">✝</div>
+      <strong>THE <span>LAST SOUL</span></strong>
+      <small>REACH • CONNECT • DISCIPLE</small>
+    </a>
+    <p class="nav-heading">MISSION MENU</p>
+    <nav>
+      <a class="nav-link active" href="#home">⌂ <span>Dashboard</span></a>
+      <a class="nav-link" href="#souls">🏆 <span>Souls Won</span></a>
+      <a class="nav-link" href="#prayer">🙏 <span>Prayer Room</span></a>
+      <a class="nav-link" href="#library">▤ <span>Digital Library</span></a>
+      <a class="nav-link" href="#faqs">? <span>Evangelism FAQs</span></a>
+      <a class="nav-link" href="#messages">✉ <span>Messages</span></a>
+      <a class="nav-link" href="#track">⌖ <span>Track Souls</span></a>
+      <a class="nav-link" href="#blog">▧ <span>Blog</span></a>
+      <a class="nav-link" href="#tutorials">▶ <span>Tutorials</span></a>
+      <a class="nav-link" href="#live">▣ <span>Live TV</span></a>
+      <button class="nav-link campaign-toggle" id="campaignToggle" aria-expanded="true">⚑ <span>Campaigns</span><b>⌄</b></button>
+      <div class="subnav" id="campaignSubnav">
+        <a href="#campaigns">＋ Join Group</a>
+        <a href="#campaigns">✚ Create Group</a>
+      </div>
+    </nav>
+    <div class="sidebar-note"><b>◎ GLOBAL MISSION</b><small>Together for Christ</small></div>
+  </aside>
+
+  <main class="main" id="home">
+    <header class="topbar">
+      <button class="menu-button" id="menuButton" aria-label="Toggle menu">☰</button>
+      <span>A WORLDWIDE ONLINE SOUL-WINNING PLATFORM</span>
+      <div class="top-right"><span class="status-dot"></span><span>REACH • CONNECT • DISCIPLE</span></div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE GREAT COMMISSION • OUR GENERATION</p>
+        <h1>UNTIL THE<br><em>LAST SOUL</em><br>IS REACHED.</h1>
+        <p class="lead">Connecting believers. Reaching nations.<br>Making disciples.</p>
+        <p class="verse">“Go into all the world and preach the gospel to every creature.” <b>— Mark 16:15</b></p>
+        <div class="hero-buttons"><a class="button gold" href="#campaigns">START SOUL WINNING →</a><a class="button outline" href="#mission">EXPLORE OUR MISSION →</a></div>
+      </div>
+      <div class="globe-wrap" aria-label="Decorative connected globe"><div class="orbit"></div><div class="globe">✦</div><span>ONE GOSPEL • EVERY NATION</span></div>
+    </section>
+
+    <section class="stats">
+      <article><b>—</b><span>Souls reached</span></article>
+      <article><b>—</b><span>Active evangelists</span></article>
+      <article><b>—</b><span>Countries reached</span></article>
+      <article><b>—</b><span>Active campaigns</span></article>
+    </section>
+
+    <section class="content-section" id="mission">
+      <div class="section-title"><p class="eyebrow">OUR PURPOSE</p><h2>A WORLD UNITED BY THE GOSPEL</h2></div>
+      <div class="feature-grid">
+        <article class="feature feature-wide">
+          <div class="cross-art">✝</div><div><small>THE GREAT COMMISSION</small><h3>Every believer. Every nation. Every soul.</h3><p>We connect people who share a passion for reaching the lost, strengthening new believers and making disciples across the world.</p><a href="#about">LEARN MORE →</a></div>
+        </article>
+        <article class="feature" id="prayer"><div class="feature-icon">🙏</div><h3>Prayer Room</h3><p>Pray together, share requests and stand with believers around the world.</p><a href="#prayer">ENTER PRAYER ROOM →</a></article>
+        <article class="feature" id="library"><div class="feature-icon">▤</div><h3>Digital Library</h3><p>Explore Bible study materials, evangelism guides and ministry resources.</p><a href="#library">EXPLORE RESOURCES →</a></article>
+        <article class="feature" id="live"><div class="feature-icon">▣</div><h3>Live TV</h3><p>Watch ministry broadcasts, teachings and special evangelism events.</p><a href="#live">WATCH BROADCASTS →</a></article>
+        <article class="feature" id="campaigns"><div class="feature-icon">⚑</div><h3>Evangelism Campaigns</h3><p>Join an outreach group or create a campaign with your community.</p><a href="#campaigns">GET INVOLVED →</a></article>
+      </div>
+    </section>
+
+    <section class="content-section" id="souls">
+      <div class="section-title"><p class="eyebrow">TAKE PART IN THE HARVEST</p><h2>YOUR NEXT STEP STARTS HERE</h2></div>
+      <div class="quick-grid">
+        <article id="track"><b>⌖</b><div><h3>Track Souls</h3><p>Support new believers through intentional follow-up and discipleship.</p></div></article>
+        <article id="messages"><b>✉</b><div><h3>Messages</h3><p>Connect with your team and encourage fellow evangelists.</p></div></article>
+        <article id="blog"><b>▧</b><div><h3>Stories & Blog</h3><p>Read testimonies, outreach stories and ministry updates.</p></div></article>
+        <article id="tutorials"><b>▶</b><div><h3>Evangelism Tutorials</h3><p>Grow in confidence through practical training and lessons.</p></div></article>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="campaign-banner"><div><p class="eyebrow">TOGETHER, WE CAN REACH MORE</p><h2>BE PART OF A GLOBAL HARVEST.</h2><p>Find an evangelism group or bring people together around a mission.</p></div><div class="banner-actions"><a class="button gold" href="#campaigns">JOIN A GROUP →</a><a class="button outline" href="#campaigns">CREATE A GROUP →</a></div></div>
+    </section>
+
+    <section class="content-section bottom-grid">
+      <article class="feature" id="faqs"><small>GROW IN YOUR CALLING</small><h3>Evangelism FAQs</h3><p>Find clear answers to common questions about sharing the Gospel.</p></article>
+      <article class="feature" id="about"><small>OUR MISSION</small><h3>Reach • Connect • Disciple</h3><p>Equipping believers to take the message of Jesus Christ to the world.</p></article>
+    </section>
+
+    <footer><strong>THE LAST SOUL</strong><p>“The harvest is plentiful.” — Matthew 9:37</p><small>© <span id="year"></span> THE LAST SOUL. A worldwide mission to share the Gospel.</small></footer>
+  </main>
+</div>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
